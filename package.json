@@ -1,0 +1,12 @@
+{
+  "name": "typescript-practice-project",
+  "version": "1.0.0",
+  "description": "Практичне завдання з TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Практичне завдання TypeScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <h1>Знайомство з TypeScript</h1>
+      <p class="subtitle">Практичне завдання з Enum, типами, функціями та подіями</p>
+
+      <div class="form">
+        <label>Ім'я:<input id="nameInput" type="text" value="Аліна" /></label>
+        <label>Вік:<input id="ageInput" type="number" value="22" min="0" /></label>
+        <label>Хобі:<input id="hobbyInput" type="text" value="фотографія" /></label>
+        <label>Років досвіду:<input id="experienceInput" type="number" value="6" /></label>
+
+        <label>
+          Колір сторінки:
+          <select id="colorSelect">
+            <option value="lightblue">Блакитний</option>
+            <option value="lightgreen">Зелений</option>
+            <option value="lightpink">Рожевий</option>
+          </select>
+        </label>
+
+        <button id="startButton" type="button">Запустити скрипт</button>
+      </div>
+
+      <div id="result" class="result"></div>
+    </section>
+  </main>
+
+  <script src="dist/script.js"></script>
+</body>
+</html>
